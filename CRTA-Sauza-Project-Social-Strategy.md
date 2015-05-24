@@ -1,4 +1,5 @@
 Project Manager: Rasha Nedeljkov, Bojana Dzulovic
+experts: Srecko Sekeljic (), Lucy Chambers, Alicja Peszkowska (apeszkowska@techsoupglobal.org), Uros 
 
 notes: https://docs.google.com/spreadsheets/d/10t9spLE92R19Yxowou59eM67SRcEbq7msAhbenv40aI/edit#gid=0
 
