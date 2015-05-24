@@ -1,5 +1,5 @@
 Project Manager: Rasha Nedeljkov, Bojana Dzulovic
-experts: Srecko Sekeljic (), Lucy Chambers, Alicja Peszkowska (apeszkowska@techsoupglobal.org), Uros 
+experts: Srecko Sekeljic (@sekeljic), Lucy Chambers (@lucyfedia), Alicja Peszkowska (apeszkowska@techsoupglobal.org), Uros Krcadinac (@krcadinac) 
 
 notes: https://docs.google.com/spreadsheets/d/10t9spLE92R19Yxowou59eM67SRcEbq7msAhbenv40aI/edit#gid=0
 
@@ -38,4 +38,3 @@ The interactive visualization of the parliamentary members income will attract u
 Resources: 6 IT students & Uros Krcadinac. How to keep them engaged and keep helping.
 * tech system for tracking bugs and problems * maintenance * CRTA takes care of the hosting
 
-Social media strategy: 
