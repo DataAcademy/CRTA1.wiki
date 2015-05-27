@@ -28,4 +28,4 @@ What is CRTA's mission in Serbia right now? A part of the open parliament projec
 Resources: 6 IT students & Uros Krcadinac. How to keep them engaged and keep helping.
 * tech system for tracking bugs and problems * maintenance * CRTA takes care of the hosting
 
-### Raw notes to be found [in this Google doc](https://docs.google.com/spreadsheets/d/10t9spLE92R19Yxowou59eM67SRcEbq7msAhbenv40aI/edit#gid=0).
+_Raw notes to be found [in this Google doc](https://docs.google.com/spreadsheets/d/10t9spLE92R19Yxowou59eM67SRcEbq7msAhbenv40aI/edit#gid=0)._
