@@ -3,7 +3,7 @@ Project will get coded by the end of June 2015.
 
 The most important thing when considering the engagement and communications strategy is that what you really want and need is to get the information out there, you don't have to focus on brining your audiences to the website, it is about distributing the message. Your audiences are not ordinary citizens, but people who are already interested in pressing the government and using transparency related data. That would be activists and independent bloggers/ media representatives, researchers. To make sure they will understand the message you do not simply need the website up. It is about showing people how to use it and attracting their attention to particular stories emerging from the data viz.
 
-## ### Important questions/ suggestions:
+## Important questions/ suggestions:
 ### How will you measure the success?
 e.g.Take down requests (making politicians uncomfortable)
 
