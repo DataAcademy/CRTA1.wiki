@@ -1,0 +1,1 @@
+This repository is a result of the 2015 POINT conference datathon. The project is a continuation of the Data Academy workshop in Belgrade in April 2015.
