@@ -1,1 +1,1 @@
-This repository is a result of the 2015 POINT conference datathon. The project is a continuation of the Data Academy workshop in Belgrade in April 2015.
+This repository is a result of the [POINT 2015 Conference Datathon](http://point.zastone.ba/en/data-academy-datathon/). The project is a continuation of the [Data Academy](http://dataacademy.strikingly.com/) workshop in Belgrade in April 2015.
